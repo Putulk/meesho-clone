@@ -1,0 +1,83 @@
+.footer {
+    background-color: #f9f9f9;
+    /* Usually footer is light or distinct background */
+    border-top: 1px solid var(--color-border);
+    padding: var(--spacing-xl) 0;
+    margin-top: var(--spacing-xl);
+}
+
+.promoSection {
+    margin-bottom: var(--spacing-xl);
+    border-bottom: 1px solid var(--color-border);
+    padding-bottom: var(--spacing-lg);
+    display: flex;
+    flex-direction: column;
+    gap: var(--spacing-sm);
+}
+
+.footerLogo {
+    width: 180px;
+    height: auto;
+    margin-bottom: var(--spacing-sm);
+}
+
+.brandDescription {
+    color: var(--color-text-main);
+    font-size: 16px;
+    line-height: 1.5;
+    max-width: 600px;
+    margin-bottom: var(--spacing-md);
+}
+
+.promoTitle {
+    font-size: 28px;
+    font-weight: 800;
+    color: var(--color-text-main);
+    margin-bottom: var(--spacing-sm);
+}
+
+.promoText {
+    color: var(--color-text-light);
+    margin-bottom: var(--spacing-sm);
+}
+
+.promoSub {
+    color: var(--color-text-main);
+    font-weight: 600;
+}
+
+.linksSection {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: var(--spacing-lg);
+}
+
+.column {
+    flex: 1;
+    min-width: 200px;
+}
+
+.column h4 {
+    font-size: 16px;
+    font-weight: 700;
+    margin-bottom: var(--spacing-md);
+    color: var(--color-text-main);
+}
+
+.column p,
+.column a {
+    display: block;
+    font-size: 12px;
+    color: var(--color-text-light);
+    margin-bottom: 8px;
+    line-height: 1.6;
+}
+
+.socials {
+    display: flex;
+    gap: var(--spacing-sm);
+    color: var(--color-primary);
+    font-weight: 600;
+    font-size: 12px;
+}
